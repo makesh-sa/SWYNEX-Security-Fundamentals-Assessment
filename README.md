@@ -1,6 +1,5 @@
 SWYNEX – Security Fundamentals Assessment
 
-Project Overview
 This project is part of my SWYNEX internship Task 1 – Security Fundamentals Assessment.
 The purpose of this practical exercise was to understand how basic network security assessments are performed in a controlled training environment.
 I used Kali Linux as my assessment machine and Metasploitable 2 as my intentionally vulnerable target machine.
