@@ -1,22 +1,15 @@
 As part of my SWYNEX internship, I performed a basic security assessment using an intentionally vulnerable training environment.
 The main objective was to identify exposed network services, understand potential security risks, collect technical evidence and recommend suitable security improvements.
-I used Kali Linux as the assessment machine and Metasploitable 2 as the target machine.
 
-Prepared Kali Linux and Metasploitable 2 in Oracle VirtualBox.      
-
-Used subnet scanning to discover active devices on the local lab network.
-
-Identified the Metasploitable 2 target IP address from the scan results.            
-
-Used Nmap to discover open TCP ports and identify running services.
-
-Opened the target web server in a browser.
-
-Reviewed the discovered services to identify potential security risks.
-
-Prepared mitigation recommendations.
-
-The Nmap command used was: nmap -sT -sV 192.168.1.7
+- I used Kali Linux as the assessment machine and Metasploitable 2 as the target machine.
+- Prepared Kali Linux and Metasploitable 2 in Oracle VirtualBox.      
+- Used subnet scanning to discover active devices on the local lab network.
+- Identified the Metasploitable 2 target IP address from the scan results.            
+- Used Nmap to discover open TCP ports and identify running services.
+- Opened the target web server in a browser.
+- Reviewed the discovered services to identify potential security risks.
+- Prepared mitigation recommendations.
+- The Nmap command used was: nmap -sT -sV 192.168.1.7
 
 ### Network Scan Results
 The scan identified 22 open TCP ports.
