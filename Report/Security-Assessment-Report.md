@@ -3,12 +3,19 @@ The main objective was to identify exposed network services, understand potentia
 I used Kali Linux as the assessment machine and Metasploitable 2 as the target machine.
 
 Prepared Kali Linux and Metasploitable 2 in Oracle VirtualBox.      
+
 Used subnet scanning to discover active devices on the local lab network.
-Identified the Metasploitable 2 target IP address from the scan results.              
+
+Identified the Metasploitable 2 target IP address from the scan results.            
+
 Used Nmap to discover open TCP ports and identify running services.
+
 Opened the target web server in a browser.
+
 Reviewed the discovered services to identify potential security risks.
+
 Prepared mitigation recommendations.
+
 The Nmap command used was: nmap -sT -sV 192.168.1.7
 
 ### Network Scan Results
