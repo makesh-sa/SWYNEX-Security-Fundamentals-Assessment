@@ -164,9 +164,7 @@ Based on the assessment, the following improvements are recommended:
 ##  Conclusion
 
 This practical assessment helped me understand how network discovery and service identification are used in cybersecurity.
-
 The Nmap scan revealed multiple exposed services and highlighted potential security concerns involving remote access, legacy software and database exposure.
-
 I also learned that discovering an open port is only the beginning of a security assessment. Each potential issue needs proper verification, evidence and a suitable mitigation recommendation.
 
 This exercise improved my understanding of basic network security assessment and technical report writing.
