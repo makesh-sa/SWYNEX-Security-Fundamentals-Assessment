@@ -82,7 +82,7 @@ The scan alone does not confirm the actual authentication requirements.
 ### Finding 3: Legacy FTP Software
 
 **Affected Component:** TCP Port 21  
-**Preliminary Risk:** High – Requires Verification
+**Preliminary Risk:** High 
 
 The scan detected vsftpd version 2.3.4. This legacy version is associated with a publicly documented backdoor issue.
 
@@ -102,7 +102,7 @@ The detected version alone does not prove that the vulnerable condition is prese
 ### Finding 4: Outdated Apache Web Server
 
 **Affected Component:** TCP Port 80  
-**Preliminary Risk:** Medium – Requires Verification
+**Preliminary Risk:** Medium 
 
 The scan identified Apache HTTP Server version 2.2.8.
 
@@ -125,7 +125,7 @@ The web server was also accessed through a browser, confirming that a website wa
 ### Finding 5: Exposed Database Services
 
 **Affected Components:** TCP Ports 3306 and 5432  
-**Preliminary Risk:** High – Requires Verification
+**Preliminary Risk:** High 
 
 The scan identified MySQL and PostgreSQL database services.
 
@@ -147,7 +147,7 @@ The scan confirms that the services are listening but does not establish whether
 - Apply least-privilege permissions.
 - Use encrypted connections where appropriate.
 
-## 6. General Security Recommendations
+##  General Security Recommendations
 
 Based on the assessment, the following improvements are recommended:
 
@@ -160,7 +160,7 @@ Based on the assessment, the following improvements are recommended:
 7. Regularly review service configurations.
 8. Monitor unexpected network activity.
 
-## 7. Conclusion
+##  Conclusion
 
 This practical assessment helped me understand how network discovery and service identification are used in cybersecurity.
 
@@ -170,7 +170,7 @@ I also learned that discovering an open port is only the beginning of a security
 
 This exercise improved my understanding of basic network security assessment and technical report writing.
 
-## 8. Tools Used
+##  Tools Used
 
 - Kali Linux
 - Metasploitable 2
@@ -178,7 +178,7 @@ This exercise improved my understanding of basic network security assessment and
 - Nmap
 - Firefox Web Browser
 
-## 9. Authorization
+##  Authorization
 
 All assessment activities were limited to my own intentionally vulnerable training environment. No unauthorized systems were tested.
 
